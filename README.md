@@ -1,22 +1,22 @@
 # Nombre del proyecto
 
-*Sustituye este título por el nombre de tu aplicación.*
+GlobalDex
 
 ## Autoría
 
-Nombre y apellidos de la persona o personas autoras del proyecto.
+Manel Ortiz Queral
 
 ## Descripción
 
-Qué problema resuelve la aplicación y a quién va dirigida.
+Es una app que sirve para consultar los datos de un Pokémon y mostrar tuyos propios, va dirigida a los aficionados de la franquicia.
 
 ## Tecnologías
 
-Kotlin y Jetpack Compose. Indica aquí la versión de Android Studio, el SDK mínimo y las librerías principales.
+Kotlin y Jetpack Compose. El SDK mínimo: API 37.0 y ("CinnamonBun"; Android 17.0.
 
 ## Funcionalidades
 
-Lista de las funcionalidades implementadas y de las pendientes.
+Aun no hay funciones implementadas
 
 ## Cómo ejecutar el proyecto
 
